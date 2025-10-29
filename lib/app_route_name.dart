@@ -1,0 +1,16 @@
+const String onBoardingRoute = 'onboarding';
+const String loginRoute = 'login';
+const String baseRoute = 'base';
+const String homeRoute = 'home';
+const String mainRoute = 'main';
+const String profileRoute = 'profile';
+const String shopRoute = 'shop';
+const String trackingRoute = 'tracking';
+const String settingsRoute = 'settings';
+const String aboutRoute = 'about';
+const String productRoute = 'product';
+const String productDetailsRoute = 'product-details';
+const String cartRoute = 'cart';
+const String orderRoute = 'order';
+const String checkoutRoute = 'checkout';
+const String orderHistoryRoute = 'order-history';

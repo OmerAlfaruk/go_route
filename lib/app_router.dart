@@ -2,6 +2,7 @@ import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:go_router_tt/app_route_name.dart';
+import 'package:go_router_tt/app_route_observer.dart';
 import 'package:go_router_tt/error/route_error_screen.dart';
 import 'package:go_router_tt/features/presentation/detail_screen.dart';
 import 'package:go_router_tt/features/presentation/base_screen.dart';
@@ -25,6 +26,7 @@ final GlobalKey<NavigatorState> shellNavigatorKey = GlobalKey<NavigatorState>(
   debugLabel: 'shell',
 );
 GoRouter appRouter = GoRouter(
+  observers: [appRouteObserver],
   navigatorKey: rootNavigatorKey,
   initialLocation: '/login',
   refreshListenable: goRouterNotifier,
@@ -40,6 +42,7 @@ GoRouter appRouter = GoRouter(
     if (!isLoggedIn) {
       return '/login';
     }
+    return null;
   },
   routes: [
     GoRoute(
